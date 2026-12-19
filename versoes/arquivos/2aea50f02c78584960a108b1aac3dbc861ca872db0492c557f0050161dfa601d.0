@@ -1,0 +1,6 @@
+# Perfil comum a todas as classes. Skills, curas, buffs, luta e coleta ficam em
+# configs/classes/<classe>.yaml (a ativa é "character"). Tudo se edita no aplicativo.
+version: 2
+character: modelo
+map: maps/exemplo.yaml
+screen: screen.yaml

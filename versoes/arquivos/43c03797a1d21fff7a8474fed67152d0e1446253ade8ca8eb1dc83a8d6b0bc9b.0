@@ -1,0 +1,5 @@
+# A posição de cada coisa na tela é automática; aqui ficam só nomes e textos.
+window_title: Florensia
+ignore_texts: []
+pet_name: ""
+revive_text: Renascimento no local salvo

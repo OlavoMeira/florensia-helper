@@ -1,0 +1,749 @@
+[
+{
+"code": "ci9uev002",
+"name": "Middle-grade emergency Ointment",
+"icon": "iep_185.png",
+"value": 730,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "ci9uev003",
+"name": "Low-grade emergency Pills",
+"icon": "iep_186.png",
+"value": 750,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc000",
+"name": "Small-sized MP Potion",
+"icon": "iep_035.png",
+"value": 1200,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc001",
+"name": "Small-sized emergency MP Potion",
+"icon": "iep_035.png",
+"value": 1200,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc010",
+"name": "Middle-sized MP Potion",
+"icon": "iep_036.png",
+"value": 1500,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc011",
+"name": "Middle-sized emergency MP Potion",
+"icon": "iep_036.png",
+"value": 1500,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc020",
+"name": "Enormous MP Potion",
+"icon": "iep_137.png",
+"value": 1940,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc021",
+"name": "Large-sized emergency MP Potion",
+"icon": "iep_037.png",
+"value": 1940,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc030",
+"name": "Minor Herbs",
+"icon": "iep_003.png",
+"value": 385,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc032",
+"name": "Minor emergency Herbs",
+"icon": "iep_003.png",
+"value": 230,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc040",
+"name": "Low-grade Herbs",
+"icon": "iep_004.png",
+"value": 550,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc041",
+"name": "Low-grade emergency Herbs",
+"icon": "iep_004.png",
+"value": 320,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc050",
+"name": "Middle-grade Herbs",
+"icon": "iep_005.png",
+"value": 1100,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc051",
+"name": "Middle-grade emergency Herbs",
+"icon": "iep_005.png",
+"value": 430,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc060",
+"name": "Minor Pills",
+"icon": "iep_019.png",
+"value": 1595,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc061",
+"name": "Minor emergency Pills",
+"icon": "iep_019.png",
+"value": 570,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc070",
+"name": "Low-grade Pills",
+"icon": "iep_020.png",
+"value": 2277,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc071",
+"name": "Low-grade emergency Pills",
+"icon": "iep_020.png",
+"value": 750,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc080",
+"name": "Middle-grade Pills",
+"icon": "iep_021.png",
+"value": 3465,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "ciagcc081",
+"name": "Middle-grade emergency Pills",
+"icon": "iep_021.png",
+"value": 970,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cied400",
+"name": "Twilight Brew",
+"icon": "edf_151.png",
+"value": 4500,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cied401",
+"name": "Azure Leaf",
+"icon": "edf_152.png",
+"value": 5000,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cied403",
+"name": "Alchemist's Twilight Brew",
+"icon": "edf_154.png",
+"value": 5250,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cied404",
+"name": "Alchemist's Azure Leaf",
+"icon": "edf_155.png",
+"value": 5750,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cieven001",
+"name": "Minor Powder",
+"icon": "iep_000.png",
+"value": 180,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven002",
+"name": "Low-grade Powder",
+"icon": "iep_001.png",
+"value": 250,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven003",
+"name": "Middle-grade Powder",
+"icon": "iep_002.png",
+"value": 330,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven004",
+"name": "Minor Ointment",
+"icon": "iep_016.png",
+"value": 440,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven005",
+"name": "Low-grade Ointment",
+"icon": "iep_017.png",
+"value": 570,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven006",
+"name": "Middle-grade Ointment",
+"icon": "iep_018.png",
+"value": 730,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven007",
+"name": "Small-sized HP Potion",
+"icon": "iep_032.png",
+"value": 920,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven008",
+"name": "Middle-sized HP Potion",
+"icon": "iep_033.png",
+"value": 1150,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven009",
+"name": "Large-sized HP Potion",
+"icon": "iep_034.png",
+"value": 1400,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven022",
+"name": "Minor Herbs",
+"icon": "iep_003.png",
+"value": 230,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cieven023",
+"name": "Low-grade Herbs",
+"icon": "iep_004.png",
+"value": 320,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cieven024",
+"name": "Middle-grade Herbs",
+"icon": "iep_005.png",
+"value": 430,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cieven025",
+"name": "Minor Pills",
+"icon": "iep_019.png",
+"value": 570,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cieven026",
+"name": "Low-grade Pills",
+"icon": "iep_020.png",
+"value": 750,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cieven027",
+"name": "Middle-grade Pills",
+"icon": "iep_021.png",
+"value": 970,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cieven028",
+"name": "Small-sized MP Potion",
+"icon": "iep_035.png",
+"value": 1200,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cieven029",
+"name": "Middle-sized MP Potion",
+"icon": "iep_036.png",
+"value": 1500,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cieven030",
+"name": "Large-sized MP Potion",
+"icon": "iep_037.png",
+"value": 1940,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cieven215",
+"name": "Vigor Arising Powder",
+"icon": "iep_002.png",
+"value": 350,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven219",
+"name": "special Recovery HP Potion",
+"icon": "iep_049.png",
+"value": 99999,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven220",
+"name": "special Recovery MP Potion",
+"icon": "iep_052.png",
+"value": 99999,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cieven221",
+"name": "Big HP improved potion type",
+"icon": "iep_048.png",
+"value": 2800,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cieven222",
+"name": "Big MP improved potion type",
+"icon": "iep_051.png",
+"value": 3800,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cievent00",
+"name": "Vigor Arising Powder",
+"icon": "iep_002.png",
+"value": 350,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc000",
+"name": "Small-sized HP Potion",
+"icon": "iep_032.png",
+"value": 920,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc001",
+"name": "Small-sized emergency HP Potion",
+"icon": "iep_032.png",
+"value": 920,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc010",
+"name": "Middle-sized HP Potion",
+"icon": "iep_033.png",
+"value": 1150,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc011",
+"name": "Middle-sized emergency HP Potion",
+"icon": "iep_033.png",
+"value": 1150,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc020",
+"name": "Enormous HP Potion",
+"icon": "iep_136.png",
+"value": 1400,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc021",
+"name": "Large-sized emergency HP Potion",
+"icon": "iep_034.png",
+"value": 1400,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc030",
+"name": "Minor Powder",
+"icon": "iep_000.png",
+"value": 350,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc032",
+"name": "Minor emergency Powder",
+"icon": "iep_000.png",
+"value": 180,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc040",
+"name": "Low-grade Powder",
+"icon": "iep_001.png",
+"value": 500,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc041",
+"name": "Low-grade emergency Powder",
+"icon": "iep_001.png",
+"value": 250,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc050",
+"name": "Middle-grade Powder",
+"icon": "iep_002.png",
+"value": 1000,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc051",
+"name": "Middle-grade emergency Powder",
+"icon": "iep_002.png",
+"value": 330,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc060",
+"name": "Minor Ointment",
+"icon": "iep_016.png",
+"value": 1450,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc061",
+"name": "Minor emergency Ointment",
+"icon": "iep_016.png",
+"value": 440,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc070",
+"name": "Low-grade Ointment",
+"icon": "iep_017.png",
+"value": 2070,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc071",
+"name": "Low-grade emergency Ointment",
+"icon": "iep_017.png",
+"value": 570,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc080",
+"name": "Middle-grade Ointment",
+"icon": "iep_018.png",
+"value": 3150,
+"cooldown": 45.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cihgcc081",
+"name": "Middle-grade emergency Ointment",
+"icon": "iep_018.png",
+"value": 730,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cimakeh01",
+"name": "Alchemist's Minor Powder",
+"icon": "iep_000.png",
+"value": 400,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cimakeh02",
+"name": "Alchemist's Low-grade Powder",
+"icon": "iep_001.png",
+"value": 550,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cimakeh03",
+"name": "Alchemist's Middle-grade Powder",
+"icon": "iep_002.png",
+"value": 1200,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cimakeh04",
+"name": "Alchemist's Minor Ointment",
+"icon": "iep_016.png",
+"value": 1740,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cimakeh05",
+"name": "Alchemist's Low-grade Ointment",
+"icon": "iep_017.png",
+"value": 2480,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cimakeh06",
+"name": "Alchemist's Middle-grade Ointment",
+"icon": "iep_018.png",
+"value": 3780,
+"cooldown": 30.0,
+"kind": "hp",
+"level": 1
+},
+{
+"code": "cimakem01",
+"name": "Alchemist's Minor Herbs",
+"icon": "iep_003.png",
+"value": 450,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cimakem02",
+"name": "Alchemist's Low-grade Herbs",
+"icon": "iep_004.png",
+"value": 600,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cimakem03",
+"name": "Alchemist's Middle-grade Herbs",
+"icon": "iep_005.png",
+"value": 1320,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cimakem04",
+"name": "Alchemist's Minor Pills",
+"icon": "iep_019.png",
+"value": 1920,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cimakem05",
+"name": "Alchemist's Low-grade Pills",
+"icon": "iep_020.png",
+"value": 2730,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cimakem06",
+"name": "Alchemist's Middle-grade Pills",
+"icon": "iep_021.png",
+"value": 4160,
+"cooldown": 30.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cimakem07",
+"name": "Alchemist's MP Potion I",
+"icon": "iep_035.png",
+"value": 5544,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cimakem08",
+"name": "Alchemist's MP Potion II",
+"icon": "iep_036.png",
+"value": 8118,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cimakem09",
+"name": "Alchemist's MP Potion III",
+"icon": "iep_037.png",
+"value": 10560,
+"cooldown": 45.0,
+"kind": "mp",
+"level": 1
+},
+{
+"code": "cisteam01",
+"name": "Special Steampunk HP Potion",
+"icon": "iep_120.png",
+"value": 100000,
+"cooldown": 300.0,
+"kind": "hp",
+"level": 80
+},
+{
+"code": "cisteam02",
+"name": "Special Steampunk MP Potion",
+"icon": "iep_121.png",
+"value": 100000,
+"cooldown": 300.0,
+"kind": "mp",
+"level": 80
+}
+]

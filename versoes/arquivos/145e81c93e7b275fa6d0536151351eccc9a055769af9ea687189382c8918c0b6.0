@@ -1,0 +1,4 @@
+# Mobs marcados: selecione o mob no jogo e aperte F6 (atacar) ou F7 (nunca começar luta).
+name: exemplo
+physical_mobs: []
+ignore_mobs: []
